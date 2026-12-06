@@ -63,7 +63,7 @@ add_filter('timber/twig', function ($twig) {
 
 add_filter('render_block', function ($content, $block) {
     if (($block['blockName'] ?? '') !== 'core/post-template'
-        || !is_page([511, 547, 1498])) {
+        || !is_page([511, 547, 1519, 1589])) {
         return $content;
     }
 
